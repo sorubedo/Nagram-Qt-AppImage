@@ -3,6 +3,8 @@ concurrency:
   group: build-nightly-${{ github.ref }}
   cancel-in-progress: true
 on:
+  schedule:
+    - cron: "0 5 1/2 * *"
   workflow_dispatch: {}
 
 permissions:
