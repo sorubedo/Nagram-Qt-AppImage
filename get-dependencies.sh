@@ -37,15 +37,6 @@ for file in LICENSE LEGAL BRANDING.md; do
 done
 echo "https://github.com/NextAlone/Nagram-Qt/tree/$tag" > "$licenses/SOURCE"
 
-# Nagram's branding guidelines reserve its icon for upstream distributions.
-fluent=https://raw.githubusercontent.com/microsoft/fluentui-system-icons
-fluent=$fluent/fc17b65170bb67729df153108c3d1b58688d9576
-icons=/usr/share/icons/hicolor/scalable/apps
-mkdir -p "$icons"
-wget -O "$icons/xyz.nextalone.nagram.desktop.svg" \
-	"$fluent/assets/Send/SVG/ic_fluent_send_48_color.svg"
-wget -O "$licenses/LICENSE.fluentui-system-icons" "$fluent/LICENSE"
-
 echo "Installing debloated packages..."
 echo "---------------------------------------------------------------"
 get-debloated-pkgs --add-common --prefer-nano ffmpeg-mini webkit2gtk-4.1-mini

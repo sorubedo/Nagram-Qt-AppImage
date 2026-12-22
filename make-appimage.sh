@@ -10,7 +10,7 @@ export ARCH VERSION
 export OUTPATH=./dist
 export ADD_HOOKS="self-updater.hook"
 export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}|latest|*$ARCH.AppImage.zsync"
-export ICON=/usr/share/icons/hicolor/scalable/apps/xyz.nextalone.nagram.desktop.svg
+export ICON=/usr/share/icons/hicolor/512x512/apps/xyz.nextalone.nagram.desktop.png
 export DESKTOP=/usr/share/applications/xyz.nextalone.nagram.desktop.desktop
 export MAIN_BIN=Nagram
 export STRACE_BINARY=Nagram

@@ -7,7 +7,7 @@
 [![Latest Stable Release](https://img.shields.io/github/v/release/sorubedo/Nagram-Qt-AppImage)](https://github.com/sorubedo/Nagram-Qt-AppImage/releases/latest)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/microsoft/fluentui-system-icons/fc17b65170bb67729df153108c3d1b58688d9576/assets/Send/SVG/ic_fluent_send_48_color.svg" width="128" />
+  <img src="https://raw.githubusercontent.com/NextAlone/Nagram-Qt/v7.4.6.1/Telegram/Resources/art/icon512.png" width="128" />
 </p>
 
 
