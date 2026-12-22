@@ -1,0 +1,6 @@
+# Nagram matches externalupdater.d entries against the full executable path.
+nagram_data=${XDG_RUNTIME_DIR:-$CACHEDIR}/nagram-appimage
+updaters=$nagram_data/NagramDesktop/externalupdater.d
+mkdir -p "$updaters"
+printf '%s\n' "$APPDIR/bin/Nagram" > "$updaters/nagram-desktop-bin.conf"
+export XDG_DATA_DIRS="$nagram_data:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
