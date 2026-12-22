@@ -2,4 +2,5 @@
 /dist/
 /_test-app/
 /nagram-desktop-bin/
+/nagram-desktop-beta-bin/
 *.AppImage*

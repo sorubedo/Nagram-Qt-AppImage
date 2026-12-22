@@ -3,7 +3,8 @@
 set -eu
 
 ARCH=$(uname -m)
-VERSION=$(pacman -Q nagram-desktop-bin | awk '{print $2; exit}')
+package=$(pacman -Qoq /usr/bin/Nagram)
+VERSION=$(pacman -Q "$package" | awk '{print $2; exit}')
 VERSION=${VERSION#*:}
 export ARCH VERSION
 export OUTPATH=./dist
@@ -16,7 +17,7 @@ export STRACE_BINARY=Nagram
 export DEPLOY_PIPEWIRE=1
 
 # Deploy dependencies
-helper=$(pacman -Qlq nagram-desktop-bin | awk '/\/TelegramWidgetHelper$/ {print; exit}')
+helper=$(pacman -Qlq "$package" | awk '/\/TelegramWidgetHelper$/ {print; exit}')
 quick-sharun \
 	/usr/bin/Nagram \
 	"$helper" \
@@ -24,7 +25,7 @@ quick-sharun \
 	/usr/lib/libwayland-*.so* \
 	/usr/lib/libwebkit2gtk-4.1.so* \
 	/usr/lib/libxcb-keysyms.so.1 \
-	/usr/share/licenses/nagram-desktop-bin
+	"/usr/share/licenses/$package"
 
 # Keep the helper next to Nagram in the subdirectory used by this release.
 helper=${helper#/usr/bin/}

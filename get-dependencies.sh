@@ -16,12 +16,20 @@ pacman -Syu --needed --noconfirm \
 	ttf-dejavu        \
 	xcb-util-keysyms
 
-make-aur-package nagram-desktop-bin
+if [ "${DEVEL_RELEASE-}" = 1 ]; then
+	package=nagram-desktop-beta-bin
+else
+	package=nagram-desktop-bin
+fi
+make-aur-package "$package"
 
 # Include the notices from the matching upstream release.
-version=$(pacman -Q nagram-desktop-bin | awk '{print $2; exit}')
+version=$(pacman -Q "$package" | awk '{print $2; exit}')
 tag=v${version%-*}
-licenses=/usr/share/licenses/nagram-desktop-bin
+case "$tag" in
+	*beta) tag=${tag%beta}-beta;;
+esac
+licenses=/usr/share/licenses/$package
 mkdir -p "$licenses"
 for file in LICENSE LEGAL BRANDING.md; do
 	wget -O "$licenses/$file" \

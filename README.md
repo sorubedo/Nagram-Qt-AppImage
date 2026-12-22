@@ -11,15 +11,15 @@
 </p>
 
 
-| Latest Stable Release | Upstream URL |
-| :---: | :---: |
-| [Click here](https://github.com/sorubedo/Nagram-Qt-AppImage/releases/latest) | [Click here](https://github.com/NextAlone/Nagram-Qt) |
+| Latest Stable Release | Latest Nightly Release | Upstream URL |
+| :---: | :---: | :---: |
+| [Click here](https://github.com/sorubedo/Nagram-Qt-AppImage/releases/latest) | [Click here](https://github.com/sorubedo/Nagram-Qt-AppImage/releases/tag/nightly) | [Click here](https://github.com/NextAlone/Nagram-Qt) |
 
 </div>
 
 ---
 
-Unofficial AppImage of Nagram Desktop for Linux, packaged from [nagram-desktop-bin](https://aur.archlinux.org/packages/nagram-desktop-bin) with [quick-sharun](https://github.com/pkgforge-dev/Anylinux-AppImages/blob/main/useful-tools/quick-sharun.sh).
+Unofficial AppImage of Nagram Desktop for Linux, packaged from [nagram-desktop-bin](https://aur.archlinux.org/packages/nagram-desktop-bin) (stable) and [nagram-desktop-beta-bin](https://aur.archlinux.org/packages/nagram-desktop-beta-bin) (nightly) with [quick-sharun](https://github.com/pkgforge-dev/Anylinux-AppImages/blob/main/useful-tools/quick-sharun.sh).
 
 **This AppImage bundles its dependencies and can run on older and musl-based Linux distributions.**
 
