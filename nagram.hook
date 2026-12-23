@@ -4,3 +4,13 @@ updaters=$nagram_data/NagramDesktop/externalupdater.d
 mkdir -p "$updaters"
 printf '%s\n' "$APPDIR/bin/Nagram" > "$updaters/nagram-desktop-bin.conf"
 export XDG_DATA_DIRS="$nagram_data:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+
+options="$DATADIR/NagramDesktop/tdata/experimental_options.json"
+if [ ! -e "$options" ] && [ ! -L "$options" ]; then
+	(
+		umask 077
+		set -C
+		mkdir -p "${options%/*}" &&
+			printf '%s\n' '{"skip-url-scheme-register":true}' > "$options"
+	) || :
+fi
